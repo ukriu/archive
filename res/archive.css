@@ -1,0 +1,20 @@
+footer .archive-source { grid-area: ring; justify-self: start; }
+.version-list { margin-top: 1.5rem; border: 1px solid var(--divider-color); }
+.version {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--background-color);
+  text-decoration: none;
+}
+.version + .version { border-top: 1px solid var(--divider-color); }
+.version > :first-child { font-family: var(--font); font-size: 1.4rem; }
+.version:hover { background: var(--surface-color); }
+.version small { display: block; color: var(--secondary-color); }
+.version.current { border-inline-start: 2px solid var(--highlight-color); }
+.version.unavailable { color: var(--secondary-color); }
+@media (max-width: 30rem) {
+  .version { gap: .5rem; padding: .75rem; grid-template-columns: 2rem minmax(0, 1fr) auto; }
+}

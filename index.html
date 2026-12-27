@@ -10,93 +10,48 @@
       <meta name="robots" content="index, follow">
       <meta name="title" content="ukriu!archive">
       <meta name="description" content="An archive of all the past iterations of my website!">
-      <meta name="theme-color" content="#000000">
+      <meta name="theme-color" content="#241629">
       <!-- Open Graph / Facebook -->
       <meta property="og:title" content="ukriu!archive">
       <meta property="og:description" content="An archive of all the past iterations of my website!">
       <meta property="og:url" content="https://archive.ukriu.com">
       <meta property="og:image" content="https://archive.ukriu.com/res/meta-img.png">
       <!-- Twitter -->
-      <meta property="twitter:card" content="summary_large_image">
+      <meta name="twitter:card" content="summary_large_image">
       <!-- Favicons -->
       <link rel="apple-touch-icon" sizes="180x180" href="https://ukriu.com/favicon/apple-touch-icon.png">
       <link rel="icon" type="image/png" sizes="32x32" href="https://ukriu.com/favicon/favicon-32x32.png">
       <link rel="icon" type="image/png" sizes="16x16" href="https://ukriu.com/favicon/favicon-16x16.png">
       <link rel="manifest" href="https://ukriu.com/favicon/site.webmanifest">
+      <link rel="stylesheet" href="res/archive.css">
+      <script defer src="res/player.js"></script>
+      <link rel="canonical" href="https://archive.ukriu.com/">
    </head>
    <body>
-      <style>
-         table {
-         margin: 0 auto;
-         border: lavenderblush solid 1px;
-         padding: 3px;
-         }
-         th, td {
-         text-align: center;
-         border: lavenderblush solid 1px;
-         padding: 4px;
-         }
-      </style>
-      <header>
-         <h1>ukriu!archive</h1>
-         <p>making myself suffer since ����</p>
-         <hr>
-      </header>
-      <main class="content" id="content">
-         <div class="content">
-            <p>This here is a list of archives for the various iterations of my website, this mostly exists so that I can realise how dumb I was and how dumb I still am.<br><br>I've tried my best to preserve my bad skills and keep the information as accurate too at the same time, so it won’t exactly be the same.</p>
-            <br>
-            <table>
-               <tr>
-                  <th>Version</th>
-                  <th>Active Link(s)</th>
-               </tr>
-               <tr>
-                   <td>V0</td>
-                   <td><a href="https://archive.ukriu.com/v0/">archive.ukriu.com/v0</a></td>
-               </tr>
-               <tr>
-                  <td>V1</td>
-                  <td>Lost to time.</td>
-               </tr>
-               <tr>
-                  <td>V2</td>
-                  </td>
-                  <td><a href="https://archive.ukriu.com/v2">archive.ukriu.com/v2</a></td>
-               </tr>
-               <tr>
-                  <td>V3</td>
-                  <td><a href="https://archive.ukriu.com/v3">archive.ukriu.com/v3</a></td>
-               </tr>
-               <tr>
-                  <td>V4</td>
-                  <td><a href="https://archive.ukriu.com/v4">archive.ukriu.com/v4</a></td>
-               </tr>
-               <tr>
-                  <td>V5</td>
-                  <td><a href="https://archive.ukriu.com/v5">archive.ukriu.com/v5</a></td>
-               </tr>
-                  <tr>
-                  <td>V6</td>
-                  <td><code>Current Version</code><br><a href="https://ukriu.com">ukriu.com</a></td>
-               </tr>
-            </table>
-         </div>
+      <header><div class="masthead">
+        <a class="wordmark" href="https://ukriu.com/">ukriu!</a>
+        <div class="header-links">
+          <a href="https://ukriu.com/">home</a>
+          <a href="https://github.com/ukriu/archive">source</a>
+        </div>
+      </div></header>
+      <main>
+        <div class="intro"><h1>archives</h1><p>An archive of all the past iterations of my website!</p></div>
+        <div class="panel"><div class="content"><p>This here is a list of archives for the various iterations of my website, this mostly exists so that I can realise how dumb I was and how dumb I still am.</p><p>I've tried my best to preserve my bad skills and keep the information as accurate too at the same time, so it won’t exactly be the same.</p><div class="version-list">
+<a class="version" href="v0/"><span>V0</span><span>archive.ukriu.com/v0</span><span aria-hidden="true">↗</span></a>
+<div class="version unavailable"><span>V1</span><span>Lost to time.</span></div>
+<a class="version" href="v2/"><span>V2</span><span>archive.ukriu.com/v2</span><span aria-hidden="true">↗</span></a>
+<a class="version" href="v3/"><span>V3</span><span>archive.ukriu.com/v3</span><span aria-hidden="true">↗</span></a>
+<a class="version" href="v4/"><span>V4</span><span>archive.ukriu.com/v4</span><span aria-hidden="true">↗</span></a>
+<a class="version" href="v5/"><span>V5</span><span>archive.ukriu.com/v5</span><span aria-hidden="true">↗</span></a>
+<a class="version current" href="https://ukriu.com/"><span>V6</span><span>ukriu.com <small>Current version</small></span><span aria-hidden="true">↗</span></a>
+</div></div></div>
       </main>
       <footer>
-         <p style="text-align:center;">
-            <a id="playButton" href="#" onclick="event.preventDefault(); togglePlayPause();">
-            ~♫ 泣きながら「命に嫌われている。」歌ってみた【こはならむ】 ♫~
-            </a>
-         </p>
-         <audio id="audioPlayer" src="https://ukriu.com/res/media/bg.m4a" type="audio/m4a"></audio>
-         <hr>
-         <div id="container">
-            <div id="left">
-               <a class="link" href="https://ukriu.com/">go back</a>
-            </div>
-         </div>
+        <a class="archive-source" href="https://github.com/ukriu/archive">source</a>
+        <audio id="audioPlayer" preload="none" src="https://ukriu.com/res/media/bg.m4a"></audio>
+        <button id="playButton" type="button" aria-pressed="false">♫ break apart - voira · <span id="playAction">[play]</span></button>
+        <a class="archives" href="https://ukriu.com/">home</a>
       </footer>
-      <script src="https://ukriu.com/res/audio.js"></script>
    </body>
 </html>
